@@ -7,6 +7,7 @@ import News from "../components/mainPage/noticeComponents/notices";
 import SubTitle from "../components/mainPage/Titles/SubTitle";
 import Line from "@/app/[locale]/components/main/line0m";
 import ButtonNotice from '../components/mainPage/noticeComponents/Button';
+import RaffleCard from '../components/mainPage/raffle/RaffleCard';
 import { authClient } from "@/lib/auth-client";
 import { useEffect } from "react";
 
@@ -62,23 +63,23 @@ export default function HomeView() {
     const t = useTranslations("homePage");
     const tNotices = useTranslations("noticeComponent");
     const translatedNotices = data.map((item: Notice) => {
-            let dateString = new Date(item.date).toLocaleDateString(locale, {
-                day: '2-digit',
-                month: '2-digit',
-                year: 'numeric'
-            });
+        let dateString = new Date(item.date).toLocaleDateString(locale, {
+            day: '2-digit',
+            month: '2-digit',
+            year: 'numeric'
+        });
 
-            if (locale === "eus") {
-                dateString = dateString.replace(/\//g, "-");
-            }
+        if (locale === "eus") {
+            dateString = dateString.replace(/\//g, "-");
+        }
 
-            return {
-                ...item,
-                title: safeTranslate(tNotices, item.titleKey),
-                category: safeTranslate(tNotices, item.categoryKey),
-                alt: safeTranslate(tNotices, item.altKey),
-                date: dateString,
-            };
+        return {
+            ...item,
+            title: safeTranslate(tNotices, item.titleKey),
+            category: safeTranslate(tNotices, item.categoryKey),
+            alt: safeTranslate(tNotices, item.altKey),
+            date: dateString,
+        };
     });
     const images = [
         { url: "https://photos.txuli.com/duranguesa/media/foto11.webp", alt: "Durangaldeko Bizikleta Eskolako txirrindulariak errepidean" },
@@ -103,8 +104,10 @@ export default function HomeView() {
             <SubTitle subTitle={t("componentSubtitle")} />
             <News items={translatedNotices} />
             <ButtonNotice />
+           
+            
+            <RaffleCard />
             <Line />
-
             {aboutusImages.map((section, idx) => (
                 <div key={idx} className="w-full relative" style={{ height: "400px" }}>
                     <div className="absolute inset-0 bg-cover bg-center filter brightness-50" style={{ backgroundImage: `url(${section.url})` }}></div>
@@ -121,6 +124,8 @@ export default function HomeView() {
                 </div>
             ))}
             <Line />
+
+
         </div>
     );
 }
