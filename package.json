@@ -21,21 +21,21 @@
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",
     "@prisma/client": "^6.19.3",
-    "@react-email/components": "1.0.1",
-    "better-auth": "^1.6.25",
+    "@react-email/components": "1.0.12",
+    "better-auth": "^1.7.32",
     "busboy": "^1.6.0",
     "discord-logify": "^0.2.2",
     "dotenv": "^16.6.1",
     "file-saver": "^2.0.5",
-    "mysql2": "^3.23.1",
-    "next": "^15.5.25",
+    "mysql2": "^3.27.0",
+    "next": "^15.5.31",
     "next-intl": "^4.13.4",
-    "nodemailer": "^9.1.1",
+    "nodemailer": "^10.6.11",
     "pdf-lib": "^1.17.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-slideshow-image": "^4.4.0",
-    "sharp": "^0.35.4"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
@@ -47,8 +47,8 @@
     "@types/nodemailer": "^8.0.1",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "@typescript-eslint/eslint-plugin": "^8.65.0",
-    "@typescript-eslint/parser": "^8.65.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "eslint": "^9.39.5",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.5",
@@ -57,6 +57,6 @@
     "prisma": "^6.19.3",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3",
-    "vitest": "^5.0.0"
+    "vitest": "^5.1.2"
   }
 }
